@@ -244,4 +244,4 @@ try {
 
 ## License
 
-Apache License 2.0
+[Apache License 2.0](LICENSE). See [licensing scope and notices](LICENSING.md) and [branding](TRADEMARKS.md).
